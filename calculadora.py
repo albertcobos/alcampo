@@ -46,7 +46,7 @@ def confirmar_continuacion():
         elif respuesta in ['n', 'no']:
             return False
         else:
-            print("Por favor responda 's' para sí o 'n' para no.")
+            print("Por favor responda 's' para sí o 'n' para nosss")
 
 
 def main():
